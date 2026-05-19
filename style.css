@@ -1,0 +1,97 @@
+body {
+    background-color: #fcf8f9;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #444;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #d47a9a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.hero-content p {
+    margin: 10px 0 0 0;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #d47a9a;
+    margin-top: 0;
+    border-bottom: 2px solid #f6e6ec;
+    padding-bottom: 6px;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.service-item {
+    background-color: #fbf3f6;
+    border-left: 5px solid #d47a9a;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.form-container input, .form-container select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+#bookNowBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: #d47a9a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#bookNowBtn:hover {
+    background-color: #b85f7e;
+}
+
+.success-card {
+    background-color: #e6f4ea;
+    color: #137333;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 15px;
+    text-align: center;
+}

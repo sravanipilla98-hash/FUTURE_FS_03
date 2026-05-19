@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>Glow Beauty Salon</h1>
+            <p>Enhancing Your Natural Beauty</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="about-section">
+            <h2>About Us</h2>
+            <p>We provide professional beauty and skincare services with experienced staff and quality products. Our mission is to make you look and feel your absolute best.</p>
+        </section>
+
+        <section class="services-section">
+            <h2>Our Services</h2>
+            <div class="services-list">
+                <div class="service-item">💇‍♀️ Hair Styling</div>
+                <div class="service-item">✨ Facial Treatment</div>
+                <div class="service-item">💄 Bridal Makeup</div>
+                <div class="service-item">💅 Manicure & Pedicure</div>
+            </div>
+        </section>
+
+        <section class="booking-section">
+            <h2>Book an Appointment</h2>
+            <div class="form-container">
+                <input type="text" id="customerName" placeholder="Your Full Name">
+                <input type="tel" id="customerPhone" placeholder="Phone Number">
+                
+                <select id="serviceSelect">
+                    <option value="" disabled selected>Select a Service</option>
+                    <option value="Hair Styling">Hair Styling</option>
+                    <option value="Facial Treatment">Facial Treatment</option>
+                    <option value="Bridal Makeup">Bridal Makeup</option>
+                    <option value="Manicure & Pedicure">Manicure & Pedicure</option>
+                </select>
+                
+                <input type="datetime-local" id="appointmentTime">
+                
+                <button id="bookNowBtn">Book Appointment</button>
+            </div>
+            
+            <div id="bookingConfirmation"></div>
+        </section>
+
+        <section class="contact-section">
+            <h2>Contact Us</h2>
+            <p>📍 Visakhapatnam, India</p>
+            <p>📞 +91 9876543210</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
